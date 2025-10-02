@@ -63,10 +63,10 @@ src/
 ```
 
 ## Link do GitHub
-[Repositório no GitHub](https://github.com/challenge-sprint3/sprint3.git)
+[Repositório no GitHub](https://github.com/carlosguedesneto/sprint3-frontend.git)
 
 ## Link do Vídeo no YouTube
-[Apresentação do Projeto](https://youtube.com/seuvideo)
+[Apresentação do Projeto]
 
 The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
