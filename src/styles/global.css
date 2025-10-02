@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+:root {
+	/* Paleta de cores principal */
+	--color-primary: #03a9f4;
+	--color-primary-dark: #0288d1;
+	--color-secondary: #ff9800;
+	--color-secondary-dark: #f57c00;
+	--color-success: #4caf50;
+	--color-error: #f44336;
+	--color-warning: #ffeb3b;
+	--color-info: #2196f3;
+	--color-bg: #f4f4f9;
+	--color-surface: #fff;
+	--color-text: #333;
+	--color-text-light: #fff;
+	--color-border: #e0e0e0;
+	scroll-behavior: smooth;
+}

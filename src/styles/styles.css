@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+/* Remove scroll horizontal em telas pequenas */
+html, body {
+  overflow-x: hidden;
+}
+
+/* Suaviza a fonte */
+* {
+  font-smooth: always;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Remove outline azul feio em botões/links clicados */
+
+:focus {
+  outline: none;
+  box-shadow: 0 0 0 2px var(--color-primary);
+}
+
+/* Corrige espaçamento do root */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Opcional: suaviza transições de hover */
+a, button, .cursor-pointer {
+  transition: color 0.2s, background 0.2s, box-shadow 0.2s;
+}
+/* Responsividade geral */
+@media (max-width: 1024px) {
+  body {
+    font-size: 16px;
+  }
+  #root {
+    padding: 0 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 15px;
+  }
+  h1 {
+    font-size: 2rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  h3 {
+    font-size: 1.2rem;
+  }
+  #root {
+    padding: 0 8px;
+  }
+  img, .responsive-img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+  a, button {
+    font-size: 1rem;
+    padding: 10px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+  #root {
+    padding: 0 4px;
+  }
+  a, button {
+    font-size: 0.95rem;
+    padding: 8px 12px;
+  }
+}
